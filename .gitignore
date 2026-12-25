@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+out/
+.DS_Store
+# Real faces stay on this computer. Remove these lines only if everyone in the photos agrees.
+faces/*
+!faces/README.md

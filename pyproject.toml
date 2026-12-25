@@ -1,0 +1,16 @@
+[project]
+name = "felt-christmas-kit"
+version = "1.0.0"
+description = "A small stop-motion felt film set, rendered with Blender's Python module"
+requires-python = "==3.13.*"
+dependencies = [
+    "bpy==5.3.1",
+    "imageio-ffmpeg==0.8.2",
+    "numpy",
+    "pillow",
+    "scipy",
+    "shapely",
+]
+
+[tool.uv]
+package = false
